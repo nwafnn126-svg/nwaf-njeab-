@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fff;
+}
+
+.sidebar_container{
+    display: flex;
+    position: relative;
+}
+
+.sidebar_container .sidebar{
+    background-color: #ccc;
+    position: fixed;
+    right: 20px;
+    top: 10px;
+    width: 280px;
+    height: 95%;
+}
+
+.sidebar_container .sidebar h1{
+    color: black;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.sidebar_container .sidebar ul li{
+    font-size: 28px;
+    padding: 10px;
+    border-bottom: 1px solid #fff;
+    float: right;
+}
+
+.sidebar_container .sidebar ul li i{
+    margin-left: 30px;
+    color: black;
+}
+
+.sidebar_container .sidebar ul li a{
+    display: block;
+    color: black;
+    padding: 10px;
+}
+
+.sidebar_container .sidebar ul li a:hover{
+    background-color: rgb(161,159,163);
+    color: red;
+}
+
+.sidebar_container .content_sec{
+    width: 70%;
+    margin-left: 20px;
+    padding: 20px;
+}
+
+.sidebar_container .content_sec label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 40px;
+    margin-right: 40px;
+    text-align: right;
+}
+
+.sidebar_container .content_sec input{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+.sidebar_container .content_sec .add{
+    background-color: blue;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.sidebar_container .content_sec .add:hover{
+    background-color: darkblue;
+}
+
+.sidebar_container table{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.sidebar_container table th,
+.sidebar_container table td{
+    font-size: 22px;
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.sidebar_container table th{
+    background-color: #f0f0f0;
+}
+
+.sidebar_container table .delet{
+    color: white;
+    font-size: 18px;
+    background-color: rgb(3,228,100);
+    padding: 8px 18px;
+    border-radius: 2px;
+    border: 1px solid rgb(145,240,182);
+    cursor: pointer;
+}
+
+.sidebar_container table .delet:hover{
+    background-color: rgb(8,94,23);
+    color: white;
+}
+
+/* start product css */
+
+.form_product{
+    width: 70%;
+    margin: 5px;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.3);
+    background: #fff;
+}
+
+h1{
+    padding: 10px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 25px;
+}
+
+input{
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #007bff;
+    border: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: white;
+    border-radius: 4px;
+}
+
+button:hover{
+    background-color: #011c38;
+    color: white;
+}
+
+#forme_control{
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* end product css */
